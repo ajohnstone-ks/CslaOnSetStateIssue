@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Business/Business.csproj" />
+  <Project Path="CslaOnSetStateIssue/CslaOnSetStateIssue.csproj" />
+  <Project Path="Remoting/Remoting.csproj" />
+</Solution>
